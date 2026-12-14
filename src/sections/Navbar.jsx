@@ -17,8 +17,8 @@ export const Navbar = () => {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Projects', href: '#projects' },
-    { name: 'CAD & Fabrication', href: '#cad' },
-    { name: 'Achievements', href: '#achievements' },
+    { name: 'CAD', href: '#cad' },
+    { name: 'Awards', href: '#achievements' },
     { name: 'Certificates', href: '#certificates' },
     { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
@@ -32,7 +32,7 @@ export const Navbar = () => {
           : 'bg-transparent py-5'
       }`}
     >
-      <div className="max-w-[1240px] mx-auto px-6 sm:px-8 flex items-center justify-between">
+      <div className="max-w-[1240px] mx-auto px-6 sm:px-8 flex items-center justify-between gap-6">
         {/* Logo / Monogram */}
         <a
           href="#"
@@ -41,18 +41,18 @@ export const Navbar = () => {
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-electric-blue to-cyan-accent flex items-center justify-center text-navy-950 font-black shadow-glow-sm group-hover:scale-105 transition-transform">
             AV
           </div>
-          <span className="hidden sm:inline font-mono text-sm tracking-wider text-text-muted group-hover:text-text-primary transition-colors">
-            ABHIRAM.VADDI
+          <span className="hidden sm:inline text-base font-semibold text-text-primary">
+            Abhiram Vaddi
           </span>
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav className="hidden xl:flex items-center gap-6">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-xs uppercase font-mono tracking-wider text-text-muted hover:text-cyan-accent transition-colors"
+              className="whitespace-nowrap text-sm text-text-muted hover:text-white transition-colors"
             >
               {link.name}
             </a>
@@ -60,7 +60,7 @@ export const Navbar = () => {
         </nav>
 
         {/* Action Button: Download Resume */}
-        <div className="hidden sm:flex items-center gap-3">
+        <div className="hidden sm:flex items-center gap-3 shrink-0 ml-auto xl:ml-0">
           <Button
             href="/assets/resume.pdf"
             target="_blank"
@@ -69,12 +69,12 @@ export const Navbar = () => {
             size="sm"
             icon={Download}
           >
-            Download Dossier (PDF)
+            Résumé (PDF)
           </Button>
         </div>
 
         {/* Mobile Hamburger Button */}
-        <div className="lg:hidden flex items-center gap-2">
+        <div className="xl:hidden flex items-center gap-2">
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2 rounded-xl bg-white/5 border border-white/10 text-text-primary hover:bg-white/10 focus:outline-none"
@@ -87,13 +87,13 @@ export const Navbar = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-navy-950 border-b border-white/10 px-6 py-5 space-y-4">
+        <div className="xl:hidden bg-navy-950 border-b border-white/10 px-6 py-5 space-y-4">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={() => setMobileMenuOpen(false)}
-              className="block text-sm font-mono tracking-wider text-text-muted hover:text-cyan-accent transition-colors"
+              className="block text-base text-text-muted hover:text-white transition-colors"
             >
               {link.name}
             </a>
@@ -108,7 +108,7 @@ export const Navbar = () => {
               icon={Download}
               className="w-full"
             >
-              Download Dossier (PDF)
+              Résumé (PDF)
             </Button>
           </div>
         </div>

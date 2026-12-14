@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Cpu, Layers, CheckCircle, AlertTriangle, ArrowRight } from 'lucide-react';
+import { Cpu, Layers, ArrowRight } from 'lucide-react';
 import { Section } from '../components/ui/Section';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Card } from '../components/ui/Card';
@@ -15,9 +15,9 @@ export const Projects = () => {
   return (
     <Section id="projects">
       <SectionHeading
-        tag="Engineering Work"
-        title="Featured Robotics &amp; Mechatronic Projects"
-        subtitle="Hardware-tested platforms combining mechanical design, sensor bus integration, and embedded control loops."
+        tag="Projects"
+        title="Selected projects"
+        subtitle="Robots and electromechanical devices I have designed, built and programmed."
       />
 
       {/* Projects Card Grid */}
@@ -52,10 +52,10 @@ export const Projects = () => {
                 <h3 className="font-heading font-bold text-lg text-white group-hover:text-cyan-accent transition-colors">
                   {proj.title}
                 </h3>
-                <div className="font-mono text-xs text-electric-blue mt-0.5 mb-2.5">
+                <div className="text-sm text-text-muted mt-0.5 mb-2.5">
                   {proj.subtitle}
                 </div>
-                <p className="text-xs text-text-muted line-clamp-3 leading-relaxed mb-4">
+                <p className="text-sm text-text-muted line-clamp-3 leading-relaxed mb-4">
                   {proj.summary}
                 </p>
 
@@ -81,7 +81,7 @@ export const Projects = () => {
                 onClick={() => setSelectedProject(proj)}
                 className="w-full justify-between group-hover:border-cyan-accent/40"
               >
-                <span>View Technical Case Study</span>
+                <span>Read more</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </Button>
             </Card>
@@ -102,7 +102,7 @@ export const Projects = () => {
               {selectedProject.badge}
             </Tag>
             <Tag variant="default" className="text-text-muted">
-              Status: {selectedProject.status}
+              {selectedProject.status}
             </Tag>
             {selectedProject.teamNote && (
               <Tag variant="default" className="text-amber-200">
@@ -111,7 +111,7 @@ export const Projects = () => {
             )}
           </div>
 
-          <div className="text-sm text-text-muted font-mono mb-4">
+          <div className="text-sm text-text-muted mb-4">
             {selectedProject.subtitle}
           </div>
 
@@ -130,17 +130,17 @@ export const Projects = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="bg-navy-900/60 p-4 rounded-xl border border-white/5">
               <h4 className="font-heading font-bold text-sm text-white mb-2 flex items-center gap-1.5">
-                <AlertTriangle size={15} className="text-amber-400" /> Problem Statement
+                The problem
               </h4>
-              <p className="text-xs text-text-muted leading-relaxed">
+              <p className="text-sm text-text-muted leading-relaxed">
                 {selectedProject.problem}
               </p>
             </div>
             <div className="bg-navy-900/60 p-4 rounded-xl border border-white/5">
               <h4 className="font-heading font-bold text-sm text-white mb-2 flex items-center gap-1.5">
-                <CheckCircle size={15} className="text-cyan-accent" /> Engineering Approach
+                What I built
               </h4>
-              <p className="text-xs text-text-muted leading-relaxed">
+              <p className="text-sm text-text-muted leading-relaxed">
                 {selectedProject.approach}
               </p>
             </div>
@@ -150,9 +150,9 @@ export const Projects = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
             <div className="bg-navy-900/80 p-4 rounded-xl border border-white/5">
               <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-cyan-accent mb-3 flex items-center gap-2">
-                <Cpu size={14} /> Hardware Infrastructure
+                <Cpu size={14} /> Hardware
               </h4>
-              <ul className="space-y-1.5 text-xs font-mono text-text-muted">
+              <ul className="space-y-1.5 text-sm text-text-muted">
                 {selectedProject.hardware.map((item, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <span className="text-cyan-accent">&bull;</span>
@@ -163,9 +163,9 @@ export const Projects = () => {
             </div>
             <div className="bg-navy-900/80 p-4 rounded-xl border border-white/5">
               <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-electric-blue mb-3 flex items-center gap-2">
-                <Layers size={14} /> Firmware &amp; Software Stack
+                <Layers size={14} /> Software
               </h4>
-              <ul className="space-y-1.5 text-xs font-mono text-text-muted">
+              <ul className="space-y-1.5 text-sm text-text-muted">
                 {selectedProject.software.map((item, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <span className="text-electric-blue">&bull;</span>
@@ -179,9 +179,9 @@ export const Projects = () => {
           {/* My Role */}
           <div className="bg-navy-900/50 p-4 rounded-xl border border-white/5">
             <h4 className="font-heading font-bold text-sm text-white mb-1.5">
-              My Engineering Role &amp; Contribution
+              My role
             </h4>
-            <p className="text-xs text-text-muted leading-relaxed">
+            <p className="text-sm text-text-muted leading-relaxed">
               {selectedProject.role}
             </p>
           </div>
@@ -190,19 +190,19 @@ export const Projects = () => {
           {selectedProject.challenges && selectedProject.challenges.length > 0 && (
             <div className="space-y-2">
               <h4 className="font-heading font-bold text-sm text-white">
-                Technical Challenges &amp; Debugging
+                Problems I solved
               </h4>
               {selectedProject.challenges.map((chal, i) => (
-                <div key={i} className="bg-navy-950/70 p-3 rounded-lg border border-white/5 text-xs text-text-muted font-mono leading-relaxed">
-                  <span className="text-cyan-accent font-bold">#{i + 1}:</span> {chal}
+                <div key={i} className="bg-navy-950/70 p-3 rounded-lg border border-white/5 text-sm text-text-muted leading-relaxed">
+                  {chal}
                 </div>
               ))}
             </div>
           )}
 
           {/* Results Block */}
-          <div className="p-3.5 rounded-xl bg-cyan-accent/5 border border-cyan-accent/20 font-mono text-xs text-cyan-accent">
-            <strong>Results &amp; Verification:</strong> {selectedProject.results}
+          <div className="p-3.5 rounded-xl bg-cyan-accent/5 border border-cyan-accent/20 text-sm text-text-primary">
+            <strong>Result:</strong> {selectedProject.results}
           </div>
         </Modal>
       )}

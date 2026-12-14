@@ -33,7 +33,7 @@ export const CertificateViewer = ({ certificates, activeIndex, onClose, onNaviga
             <span className="font-heading font-bold text-sm sm:text-base text-text-primary truncate max-w-xs sm:max-w-md">
               {activeCert.title}
             </span>
-            <span className="text-xs text-text-muted font-mono">
+            <span className="text-xs text-text-muted">
               {activeCert.issuer} &bull; {activeCert.date}
             </span>
           </div>
@@ -94,7 +94,7 @@ export const CertificateViewer = ({ certificates, activeIndex, onClose, onNaviga
         </div>
 
         {/* Bottom index pill */}
-        <div className="absolute bottom-4 z-20 px-3 py-1 bg-navy-900/80 border border-white/10 rounded-full text-xs font-mono text-cyan-accent">
+        <div className="absolute bottom-4 z-20 px-3 py-1 bg-navy-900/80 border border-white/10 rounded-full text-xs text-cyan-accent">
           {activeIndex + 1} / {certificates.length}
         </div>
       </div>

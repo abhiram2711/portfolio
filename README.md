@@ -1,71 +1,39 @@
-# 3D Engineering Portfolio — Abhiram Vaddi
+# Abhiram Vaddi – Portfolio
 
-> Production-grade 3D mechanical engineering and embedded systems portfolio built with React (Vite), Tailwind CSS, Framer Motion, and React Three Fiber.
+Personal portfolio of Abhiram Vaddi, a Mechanical Engineering student at Ramachandra College of Engineering (Autonomous), Eluru, India. It covers my robotics and embedded projects, CAD work, awards and certificates.
 
-![Portfolio Preview](/public/assets/profile.png)
-
-## 👤 Profile
-- **Name:** Abhiram Vaddi
-- **Degree:** B.Tech in Mechanical Engineering
-- **Institution:** Ramachandra College of Engineering (Autonomous), Eluru, AP, India
-- **CGPA:** 7.43
-- **Focus:** Mechatronics, Embedded Firmware (ESP32 / FreeRTOS), Robotics, Parametric 3D CAD (SolidWorks), and UAV Systems
 - **LinkedIn:** [Abhiram Vaddi](https://www.linkedin.com/in/abhiram-vaddi-4bb285366)
 - **GitHub:** [abhiram2711](https://github.com/abhiram2711)
 
----
+## Projects featured
 
-## 🚀 Key Projects
+1. **AeroThermal Edge**: thermal imaging payload for search-and-rescue drones (1st Prize, RIC 2026)
+2. **RC / Autonomous Robot – Mark 2**: ESP32 robot with Bluetooth control and obstacle avoidance
+3. **Obstacle-Avoidance Robot – Mark 1**: my first Arduino robot
+4. **Go-Kart GPS Lap Timer**: GPS-based lap timing with no trackside equipment
+5. **Smart Electricity Monitor**: clamp-on power meter built at the Prakalp 24-hour hackathon
+6. **Desk Companion "Buddy"**: ESP32 desk gadget with an OLED face
 
-1. **AeroThermal Edge**
-   - *1st Prize Winner, Rashtriya Innovation Challenge (RIC 2026)*
-   - Dual-core ESP32-S3 search-and-rescue UAV payload with AMG8833 thermal array and Webots simulation.
-   - Team: Vaddi Abhiram & Tangala Kumar Babu.
+## Editing content
 
-2. **Smart RC Multi-Mode Robot – Mark 2**
-   - ESP32-powered differential 4WD robot with Bluetooth SPP, non-blocking ultrasonic state machine, and real-time OLED telemetry.
+All text lives in `src/data/`:
 
-3. **Autonomous Obstacle-Avoidance Robot – Mark 1**
-   - Arduino UNO ground rover with dedicated power rail isolation, star grounding, and H-bridge motor driver diagnostics.
+- `profile.js`: name, links, bio
+- `projects.js`: project cards and detail pages
+- `achievements.js`: awards (set `confirmed: false` to hide one)
+- `certificates.js`: certificates (use `image: null` until a scan is added)
+- `skills.js`: skills and CAD gallery
 
-4. **Go-Kart GPS Telemetry & Lap Timing System**
-   - High-rate u-blox GNSS timing computer with 2D computational geometry virtual finish gate crossing and ESP32 SoftAP web server.
+Images go in `public/assets/`.
 
-5. **Smart Electricity Monitor – Embedded Fusion**
-   - Prakalp 24-Hour Hackathon project. Non-invasive True RMS energy node with SCT-013 split-core CT sensor and DC bias network.
+## Tech stack
 
-6. **Desk Companion "Buddy"**
-   - Tactile single-button state machine on ESP32 driving SSD1306 OLED mood face, clock, Pomodoro, and reflex game.
+React 18, Vite 6, Tailwind CSS, Framer Motion, Lucide icons. Hosted on Vercel.
 
----
-
-## 🛠️ CAD & Prototyping
-- **SolidWorks:** Parametric spur gear modeling, flanged tee pipe junction, and standardized hex fasteners.
-- **Manufacturing:** 2D orthographic drafting with GD&T callouts and section A-A, alongside Cura 3D slicing with tree supports.
-
----
-
-## ⚡ Tech Stack
-- **Framework:** React 18, Vite 6
-- **Styling:** Tailwind CSS, Lucide React icons
-- **3D & Animation:** React Three Fiber (`@react-three/fiber`), Drei (`@react-three/drei`), Three.js, Framer Motion
-- **Hosting:** Vercel
-
----
-
-## 💻 Local Development
+## Local development
 
 ```bash
-# Clone the repository
-git clone https://github.com/abhiram2711/portfolio.git
-cd portfolio
-
-# Install dependencies
 npm install
-
-# Start Vite dev server
-npm run dev
-
-# Build for production
-npm run build
+npm run dev     # start the dev server
+npm run build   # production build
 ```

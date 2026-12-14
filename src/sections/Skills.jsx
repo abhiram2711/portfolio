@@ -18,9 +18,9 @@ export const Skills = () => {
   return (
     <Section id="skills">
       <SectionHeading
-        tag="Capabilities"
-        title="Engineering Skills &amp; Technical Toolkit"
-        subtitle="Competencies directly demonstrated in physical prototypes, CAD assemblies, and microcontroller firmware."
+        tag="Skills"
+        title="Skills"
+        subtitle="Everything listed here I have used in at least one of the projects above."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -47,15 +47,12 @@ export const Skills = () => {
 
                 <div className="flex flex-wrap gap-2.5">
                   {group.skills.map((skill, i) => (
-                    <div
+                    <span
                       key={i}
-                      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-950/70 border border-white/10 text-xs font-mono text-text-primary hover:border-cyan-accent/40 transition-colors"
+                      className="inline-flex items-center px-3 py-1.5 rounded-lg bg-navy-950/70 border border-white/10 text-sm text-text-primary"
                     >
-                      <span>{skill.name}</span>
-                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-white/5 text-cyan-accent border border-white/5">
-                        {skill.level}
-                      </span>
-                    </div>
+                      {skill}
+                    </span>
                   ))}
                 </div>
               </Card>

@@ -22,7 +22,7 @@ export const Button = ({
   };
 
   const sizes = {
-    sm: 'text-xs px-3.5 py-1.5 gap-1.5 font-mono',
+    sm: 'text-xs px-3.5 py-1.5 gap-1.5',
     md: 'text-sm px-5 py-2.5 gap-2',
     lg: 'text-base px-6 py-3.5 gap-2.5',
   };

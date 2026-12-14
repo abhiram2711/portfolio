@@ -1,44 +1,44 @@
 export const skillsData = [
   {
-    category: "Mechanical Design & Prototyping",
+    category: "Mechanical Design",
     skills: [
-      { name: "SolidWorks 3D CAD", level: "Advanced" },
-      { name: "3D Printing & FDM Slicing (Cura)", level: "Advanced" },
-      { name: "Design for Assembly (DFA)", level: "Intermediate" },
-      { name: "Parametric Mechanism Modeling", level: "Advanced" },
-      { name: "Chassis & Enclosure Fabrication", level: "Advanced" }
+      "SolidWorks (parts, assemblies, drawings)",
+      "2D engineering drawings",
+      "FDM 3D printing (Cura)",
+      "Design for assembly",
+      "Chassis and enclosure fabrication"
     ]
   },
   {
-    category: "Embedded Systems & Electronics",
+    category: "Embedded Systems",
     skills: [
-      { name: "ESP32 & ESP32-S3", level: "Advanced" },
-      { name: "Arduino Microcontrollers", level: "Advanced" },
-      { name: "Embedded C / C++", level: "Advanced" },
-      { name: "FreeRTOS Dual-Core Tasks", level: "Intermediate" },
-      { name: "I2C, SPI, UART Communication", level: "Advanced" },
-      { name: "Power Rail Isolation & Star Grounding", level: "Advanced" }
+      "ESP32 / ESP32-S3",
+      "Arduino",
+      "C / C++",
+      "FreeRTOS",
+      "I2C, SPI, UART",
+      "Power supply design and grounding"
     ]
   },
   {
     category: "Robotics & Sensors",
     skills: [
-      { name: "TB6612FNG Motor Drivers", level: "Advanced" },
-      { name: "PWM Motor Control & Ramping", level: "Advanced" },
-      { name: "u-blox GNSS / GPS Telemetry", level: "Advanced" },
-      { name: "Ultrasonic Sonar (HC-SR04)", level: "Advanced" },
-      { name: "Thermal IR Array Sensing (AMG8833)", level: "Intermediate" },
-      { name: "Non-Invasive CT Current Sensors", level: "Intermediate" }
+      "DC motor drivers and PWM control",
+      "GPS (u-blox)",
+      "Ultrasonic distance sensors",
+      "Thermal IR sensors (AMG8833)",
+      "Current sensing (CT clamps)",
+      "OLED displays"
     ]
   },
   {
-    category: "Engineering Tools & Diagnostics",
+    category: "Tools",
     skills: [
-      { name: "Digital Multimeter & Oscilloscope", level: "Intermediate" },
-      { name: "Benchtop Power Supply Diagnostics", level: "Advanced" },
-      { name: "Python 3 & Simulation (Webots)", level: "Intermediate" },
-      { name: "Git & GitHub Version Control", level: "Intermediate" },
-      { name: "SSD1306 OLED Telemetry HUDs", level: "Advanced" }
+      "Multimeter and oscilloscope",
+      "Bench power supply",
+      "Python",
+      "Webots simulation",
+      "Git and GitHub"
     ]
   }
 ];
@@ -46,30 +46,30 @@ export const skillsData = [
 export const cadGalleryData = [
   {
     id: "gear-slicing",
-    title: "Parametric Spur Gear CAD & 3D Print Slicing",
-    description: "SolidWorks involute gear modeling alongside multi-layer slicing toolpath simulation in Cura for FDM manufacturing.",
+    title: "Spur Gear",
+    description: "Involute spur gear modeled in SolidWorks and sliced in Cura for FDM printing.",
     image: "/assets/cad/cad_gear_preview.jpg",
-    tags: ["SolidWorks", "Additive Manufacturing", "FDM Slicing"]
+    tags: ["SolidWorks", "Cura", "3D printing"]
   },
   {
     id: "fastener-slicing",
-    title: "Hexagonal Metric Fastener CAD & Support Generation",
-    description: "Standardized metric hex-head bolt modeling in SolidWorks with tree support geometry evaluation for vertical print orientation.",
+    title: "Hex Bolt",
+    description: "Metric hex-head bolt modeled in SolidWorks, with tree supports set up for printing it upright.",
     image: "/assets/cad/cad_fastener_preview.jpg",
-    tags: ["SolidWorks", "Fastener Design", "3D Printing"]
+    tags: ["SolidWorks", "3D printing"]
   },
   {
     id: "flanged-pipe",
-    title: "Flanged Tee Pipe Junction – 3D CAD Modeling",
-    description: "Parametric 3D SolidWorks assembly of a flanged hydraulic/pneumatic pipe junction with multi-axis flanged ports and bolt circles.",
+    title: "Flanged Tee Pipe Fitting – 3D Model",
+    description: "Flanged tee pipe junction modeled in SolidWorks, with bolt circles on each flange.",
     image: "/assets/cad/cad_pipe_fitting.jpg",
-    tags: ["SolidWorks", "3D Modeling", "Fluid Components"]
+    tags: ["SolidWorks", "3D modeling"]
   },
   {
     id: "flanged-pipe-drawing",
-    title: "Flanged Tee Pipe Junction – 2D Engineering Drafting",
-    description: "Technical drafting sheet featuring front elevation, plan view, and cross-section A-A with PCD 75 bolt hole patterns, fillet radii, and ISO dimensional tolerances.",
+    title: "Flanged Tee Pipe Fitting – Drawing",
+    description: "Engineering drawing of the same fitting: front view, top view and section A-A, with the 75 mm PCD bolt pattern, fillets and tolerances.",
     image: "/assets/cad/cad_pipe_drawing.jpg",
-    tags: ["2D Drafting", "GD&T", "Orthographic Projection", "Section Views"]
+    tags: ["Drafting", "Orthographic views", "Section views"]
   }
 ];

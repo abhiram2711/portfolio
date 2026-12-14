@@ -13,8 +13,7 @@ export const SectionHeading = ({ tag, title, subtitle, align = 'left' }) => {
       className={`mb-12 ${isCenter ? 'text-center mx-auto' : ''}`}
     >
       {tag && (
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium tracking-wider text-cyan-accent bg-cyan-accent/10 border border-cyan-accent/20 uppercase mb-3">
-          <span className="w-1.5 h-1.5 rounded-full bg-cyan-accent animate-pulse" />
+        <span className="block text-xs font-semibold tracking-widest text-cyan-accent uppercase mb-3">
           {tag}
         </span>
       )}
@@ -26,7 +25,6 @@ export const SectionHeading = ({ tag, title, subtitle, align = 'left' }) => {
           {subtitle}
         </p>
       )}
-      <div className={`mt-4 h-1 w-16 bg-gradient-to-r from-electric-blue to-cyan-accent rounded-full ${isCenter ? 'mx-auto' : ''}`} />
     </motion.div>
   );
 };

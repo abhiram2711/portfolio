@@ -19,8 +19,8 @@ export const Footer = () => {
             <div className="font-heading font-bold text-sm text-white">
               {profile.name}
             </div>
-            <div className="font-mono text-xs text-text-muted">
-              Mechanical Engineering &bull; Mechatronics &bull; Robotics
+            <div className="text-xs text-text-muted">
+              Mechanical Engineering &middot; Mechatronics &middot; Robotics
             </div>
           </div>
         </div>
@@ -57,16 +57,15 @@ export const Footer = () => {
         {/* Back to Top */}
         <button
           onClick={scrollToTop}
-          className="flex items-center gap-2 font-mono text-xs text-text-muted hover:text-cyan-accent transition-colors px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 hover:border-cyan-accent/30"
+          className="flex items-center gap-2 text-xs text-text-muted hover:text-cyan-accent transition-colors px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 hover:border-cyan-accent/30"
         >
           <span>Back to Top</span>
           <ArrowUp size={14} />
         </button>
       </div>
 
-      <div className="max-w-[1240px] mx-auto mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left text-xs font-mono text-text-subtle gap-2">
-        <div>&copy; {new Date().getFullYear()} Abhiram Vaddi. All project technical architectures validated on hardware.</div>
-        <div>Built with React, Vite, Tailwind CSS &amp; React Three Fiber.</div>
+      <div className="max-w-[1240px] mx-auto mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-center sm:text-left text-xs text-text-subtle gap-2">
+        <div>&copy; {new Date().getFullYear()} Abhiram Vaddi</div>
       </div>
     </footer>
   );

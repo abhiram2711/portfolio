@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Box, Eye, X, ZoomIn } from 'lucide-react';
+import { X, ZoomIn } from 'lucide-react';
 import { Section } from '../components/ui/Section';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Card } from '../components/ui/Card';
 import { Tag } from '../components/ui/Tag';
-import { ExplodedViewCanvas } from '../components/3d/ExplodedViewCanvas';
 import { cadGalleryData } from '../data/skills';
 
 export const CadGallery = () => {
@@ -14,15 +13,10 @@ export const CadGallery = () => {
   return (
     <Section id="cad">
       <SectionHeading
-        tag="CAD &amp; Fabrication"
-        title="SolidWorks 3D Modeling &amp; Rapid Prototyping"
-        subtitle="Parametric component modeling, mechanical drafting, tolerance checks, and 3D printing toolpaths."
+        tag="CAD"
+        title="CAD and 3D printing"
+        subtitle="Parts and drawings I have modeled in SolidWorks and prepared for printing."
       />
-
-      {/* Interactive 3D Exploded View Canvas */}
-      <div className="mb-10">
-        <ExplodedViewCanvas />
-      </div>
 
       {/* Real CAD Gallery Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -56,7 +50,7 @@ export const CadGallery = () => {
                 <h3 className="font-heading font-bold text-base text-white group-hover:text-cyan-accent transition-colors">
                   {item.title}
                 </h3>
-                <p className="text-xs text-text-muted mt-2 leading-relaxed">
+                <p className="text-sm text-text-muted mt-2 leading-relaxed">
                   {item.description}
                 </p>
               </div>
@@ -105,7 +99,7 @@ export const CadGallery = () => {
               <h4 className="font-heading font-bold text-lg text-white">
                 {activeLightboxImage.title}
               </h4>
-              <p className="text-xs sm:text-sm text-text-muted mt-1 font-mono">
+              <p className="text-sm text-text-muted mt-1">
                 {activeLightboxImage.description}
               </p>
             </motion.div>

@@ -1,7 +1,7 @@
 export const profile = {
   name: "Abhiram Vaddi",
   title: "Mechanical Engineering Undergraduate",
-  tagline: "Mechanical Engineering | Robotics | Embedded Systems | UAV",
+  tagline: "Mechanical Design · Robotics · Embedded Systems",
   college: "Ramachandra College of Engineering (Autonomous), Eluru, Andhra Pradesh, India",
   degree: "B.Tech – Mechanical Engineering (2025–2029)",
   cgpa: "7.43",
@@ -12,9 +12,9 @@ export const profile = {
   photoPath: "/assets/profile.png",
   stats: [
     { label: "CGPA", value: "7.43" },
-    { label: "Projects Built", value: "5+" },
-    { label: "Hackathon Prizes", value: "2" },
-    { label: "Hands-on Workshops", value: "2" },
+    { label: "Projects", value: "6" },
+    { label: "Competition wins", value: "2" },
+    { label: "Workshops", value: "2" },
   ],
-  bio: `Mechanical Engineering student at Ramachandra College of Engineering with a passionate focus on robotics, mechatronics, and rapid hardware prototyping. I bridge parametric CAD modeling in SolidWorks and 3D printing with embedded C/C++ firmware on ESP32 and Arduino, developing functional electromechanical prototypes from ground up.`
+  bio: `I'm a Mechanical Engineering student at Ramachandra College of Engineering, Eluru. Most of my time outside class goes into building small robots and electromechanical prototypes: I model parts in SolidWorks, print them on FDM printers, and write the firmware for ESP32 and Arduino boards that drive them.`
 };
